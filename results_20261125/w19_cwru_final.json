@@ -1,0 +1,202 @@
+{
+ "0.5": [
+  {
+   "fid": "100",
+   "truth": "healthy",
+   "pred": "healthy",
+   "sO": 1.23,
+   "sI": 1.01
+  },
+  {
+   "fid": "105",
+   "truth": "inner",
+   "pred": "inner",
+   "sO": 1.48,
+   "sI": 3.36
+  },
+  {
+   "fid": "107",
+   "truth": "healthy",
+   "pred": "healthy",
+   "sO": 1.24,
+   "sI": 1.21
+  },
+  {
+   "fid": "118",
+   "truth": "outer",
+   "pred": "healthy",
+   "sO": 1.09,
+   "sI": 0.87
+  },
+  {
+   "fid": "130",
+   "truth": "outer_early",
+   "pred": "outer",
+   "sO": 4.29,
+   "sI": 1.31
+  },
+  {
+   "fid": "131",
+   "truth": "outer_early",
+   "pred": "outer",
+   "sO": 6.09,
+   "sI": 1.36
+  },
+  {
+   "fid": "132",
+   "truth": "outer_early",
+   "pred": "outer",
+   "sO": 5.26,
+   "sI": 1.35
+  },
+  {
+   "fid": "133",
+   "truth": "outer_early",
+   "pred": "outer",
+   "sO": 4.77,
+   "sI": 1.41
+  },
+  {
+   "fid": "135",
+   "truth": "outer",
+   "pred": "healthy",
+   "sO": 1.4,
+   "sI": 1.0
+  },
+  {
+   "fid": "169",
+   "truth": "inner",
+   "pred": "healthy",
+   "sO": 1.16,
+   "sI": 1.55
+  },
+  {
+   "fid": "185",
+   "truth": "outer",
+   "pred": "healthy",
+   "sO": 1.0,
+   "sI": 0.82
+  },
+  {
+   "fid": "209",
+   "truth": "ball",
+   "pred": "inner",
+   "sO": 1.4,
+   "sI": 3.53
+  },
+  {
+   "fid": "222",
+   "truth": "outer",
+   "pred": "healthy",
+   "sO": 1.04,
+   "sI": 0.94
+  },
+  {
+   "fid": "97",
+   "truth": "healthy",
+   "pred": "healthy",
+   "sO": 1.19,
+   "sI": 1.07
+  }
+ ],
+ "2.0": [
+  {
+   "fid": "100",
+   "truth": "healthy",
+   "pred": "healthy",
+   "sO": 1.86,
+   "sI": 1.47
+  },
+  {
+   "fid": "105",
+   "truth": "inner",
+   "pred": "inner",
+   "sO": 2.41,
+   "sI": 9.54
+  },
+  {
+   "fid": "107",
+   "truth": "healthy",
+   "pred": "healthy",
+   "sO": 2.12,
+   "sI": 2.62
+  },
+  {
+   "fid": "118",
+   "truth": "outer",
+   "pred": "healthy",
+   "sO": 1.76,
+   "sI": 1.36
+  },
+  {
+   "fid": "130",
+   "truth": "outer_early",
+   "pred": "outer",
+   "sO": 14.35,
+   "sI": 2.69
+  },
+  {
+   "fid": "131",
+   "truth": "outer_early",
+   "pred": "outer",
+   "sO": 15.63,
+   "sI": 3.61
+  },
+  {
+   "fid": "132",
+   "truth": "outer_early",
+   "pred": "outer",
+   "sO": 13.4,
+   "sI": 3.62
+  },
+  {
+   "fid": "133",
+   "truth": "outer_early",
+   "pred": "outer",
+   "sO": 12.18,
+   "sI": 4.17
+  },
+  {
+   "fid": "135",
+   "truth": "outer",
+   "pred": "healthy",
+   "sO": 2.84,
+   "sI": 1.71
+  },
+  {
+   "fid": "169",
+   "truth": "inner",
+   "pred": "healthy",
+   "sO": 1.95,
+   "sI": 2.61
+  },
+  {
+   "fid": "185",
+   "truth": "outer",
+   "pred": "healthy",
+   "sO": 1.14,
+   "sI": 0.99
+  },
+  {
+   "fid": "209",
+   "truth": "ball",
+   "pred": "inner",
+   "sO": 2.6,
+   "sI": 8.15
+  },
+  {
+   "fid": "222",
+   "truth": "outer",
+   "pred": "healthy",
+   "sO": 1.97,
+   "sI": 1.38
+  },
+  {
+   "fid": "97",
+   "truth": "healthy",
+   "pred": "healthy",
+   "sO": 1.88,
+   "sI": 1.65
+  }
+ ]
+}
