@@ -31,11 +31,18 @@ pip install numpy scipy matplotlib scikit-learn torch
 
 ```bash
 cd code
-python pb_load.py            # 自检：能否读到全部录制
-python w12_mband.py          # 主方法：多频带梳状谱投票
-python w23_pu_final.py       # PU 全量判据
-python w24_judge2.py         # 最终判据汇总
+python pb_load.py                           # 自检：能否读到全部录制
+PB_DIR=~/datasets/paderborn \
+OUT_DIR=~/cache/export_w12_full \
+python run_pu_all.py --nproc 32             # 主方法：全量 2560 条多带投票（并行、断点续跑）
+python run_pu_all.py --summarize            # 只汇总：每轴承×工况中位 + 判据命中
+python w12_mband.py                         # 旧版：只跑 N15 部分轴承
+python w23_pu_final.py / w24_judge2.py       # 旧版判据（依赖 /data/cache/export_w7mb 旧缓存）
 ```
+
+`run_pu_all.py` 是最小可复现入口：只要 numpy/scipy + Paderborn 原始数据，
+每文件约 0.2 s（单核），2560 条约 9 分钟单核、2-3 分钟 32 核。
+输出 `rows.json`（每录制 sO/sI）、`table.json`（轴承×工况中位）与判据命中率。
 
 超过 10 分钟的计算请用 GPU 机 / 32 核并行，本机 2 核定位于调试。
 

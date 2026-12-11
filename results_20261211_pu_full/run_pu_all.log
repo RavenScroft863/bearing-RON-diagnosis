@@ -1,0 +1,95 @@
+total=2560 todo=2560 out=/tmp/w12full nproc=2
+  50/2560  0.1 min  eta 5.7 min
+  100/2560  0.2 min  eta 5.9 min
+  150/2560  0.4 min  eta 5.7 min
+  200/2560  0.5 min  eta 5.5 min
+  250/2560  0.6 min  eta 5.4 min
+  300/2560  0.7 min  eta 5.3 min
+  350/2560  0.8 min  eta 5.1 min
+  400/2560  0.9 min  eta 5.0 min
+  450/2560  1.0 min  eta 4.9 min
+  500/2560  1.2 min  eta 4.8 min
+  550/2560  1.3 min  eta 4.7 min
+  600/2560  1.4 min  eta 4.5 min
+  650/2560  1.5 min  eta 4.4 min
+  700/2560  1.6 min  eta 4.3 min
+  750/2560  1.7 min  eta 4.2 min
+  800/2560  1.9 min  eta 4.1 min
+  850/2560  2.0 min  eta 4.0 min
+  900/2560  2.1 min  eta 3.9 min
+  950/2560  2.2 min  eta 3.8 min
+[fail] /tmp/w12full/KA08__N15_M01_F10__2.npz :: TypeError: Expecting matrix here
+  1000/2560  2.3 min  eta 3.6 min
+  1050/2560  2.5 min  eta 3.5 min
+  1100/2560  2.6 min  eta 3.4 min
+  1150/2560  2.7 min  eta 3.3 min
+  1200/2560  2.8 min  eta 3.2 min
+  1250/2560  2.9 min  eta 3.0 min
+  1300/2560  3.0 min  eta 2.9 min
+  1350/2560  3.1 min  eta 2.8 min
+  1400/2560  3.2 min  eta 2.7 min
+  1450/2560  3.4 min  eta 2.6 min
+  1500/2560  3.5 min  eta 2.5 min
+  1550/2560  3.6 min  eta 2.3 min
+  1600/2560  3.7 min  eta 2.2 min
+  1650/2560  3.8 min  eta 2.1 min
+  1700/2560  3.9 min  eta 2.0 min
+  1750/2560  4.0 min  eta 1.9 min
+  1800/2560  4.2 min  eta 1.8 min
+  1850/2560  4.3 min  eta 1.6 min
+  1900/2560  4.4 min  eta 1.5 min
+  1950/2560  4.5 min  eta 1.4 min
+  2000/2560  4.6 min  eta 1.3 min
+  2050/2560  4.7 min  eta 1.2 min
+  2100/2560  4.9 min  eta 1.1 min
+  2150/2560  5.0 min  eta 0.9 min
+  2200/2560  5.1 min  eta 0.8 min
+  2250/2560  5.2 min  eta 0.7 min
+  2300/2560  5.3 min  eta 0.6 min
+  2350/2560  5.4 min  eta 0.5 min
+  2400/2560  5.5 min  eta 0.4 min
+  2450/2560  5.6 min  eta 0.3 min
+  2500/2560  5.8 min  eta 0.1 min
+  2550/2560  5.9 min  eta 0.0 min
+  2560/2560  5.9 min  eta 0.0 min
+
+=== files=2559 bearings=32
+conds: ['N09_M07_F10', 'N15_M01_F10', 'N15_M07_F04', 'N15_M07_F10']
+K001   healthy  sO= 1.38 sI= 1.60  (n_cond=4)
+K002   ball     sO= 1.31 sI= 1.72  (n_cond=4)
+K003   healthy  sO= 1.38 sI= 1.62  (n_cond=4)
+K004   healthy  sO= 1.39 sI= 1.61  (n_cond=4)
+K005   ball     sO= 1.37 sI= 1.57  (n_cond=4)
+K006   healthy  sO= 1.40 sI= 1.60  (n_cond=4)
+KA01   ball     sO=12.94 sI= 1.64  (n_cond=4)
+KA03   ball     sO= 1.68 sI= 1.87  (n_cond=4)
+KA04   outer    sO= 3.58 sI= 1.91  (n_cond=4)
+KA05   ball     sO= 1.67 sI= 1.74  (n_cond=4)
+KA06   ball     sO= 2.24 sI= 1.78  (n_cond=4)
+KA07   ball     sO= 2.88 sI= 1.74  (n_cond=4)
+KA08   ball     sO= 2.25 sI= 1.69  (n_cond=4)
+KA09   ball     sO= 2.59 sI= 1.67  (n_cond=4)
+KA15   outer    sO= 1.52 sI= 2.00  (n_cond=4)
+KA16   outer    sO= 4.37 sI= 1.93  (n_cond=4)
+KA22   outer    sO= 1.38 sI= 2.09  (n_cond=4)
+KA30   ball     sO= 1.41 sI= 1.65  (n_cond=4)
+KB23   ball     sO= 1.46 sI= 1.73  (n_cond=4)
+KB24   ball     sO= 1.41 sI= 1.78  (n_cond=4)
+KB27   ball     sO= 1.48 sI= 1.94  (n_cond=4)
+KI01   inner    sO= 1.31 sI= 2.33  (n_cond=4)
+KI03   ball     sO= 1.37 sI= 1.89  (n_cond=4)
+KI04   ball     sO= 1.34 sI= 1.66  (n_cond=4)
+KI05   ball     sO= 1.31 sI= 1.76  (n_cond=4)
+KI07   ball     sO= 1.30 sI= 1.73  (n_cond=4)
+KI08   ball     sO= 1.31 sI= 1.67  (n_cond=4)
+KI14   ball     sO= 1.32 sI= 1.90  (n_cond=4)
+KI16   inner    sO= 1.93 sI= 1.98  (n_cond=4)
+KI17   ball     sO= 1.36 sI= 2.01  (n_cond=4)
+KI18   inner    sO= 1.30 sI= 2.53  (n_cond=4)
+KI21   ball     sO= 1.34 sI= 2.05  (n_cond=4)
+
+=== 判据：内圈 sI>1.9 且 sI>=sO；否则外圈 max(sO,sI)>2.0
+ball     0/84 = 0.00
+healthy  16/16 = 1.00
+inner    9/12 = 0.75
+outer    8/16 = 0.50
