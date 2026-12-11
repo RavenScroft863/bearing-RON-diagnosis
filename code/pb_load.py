@@ -13,7 +13,7 @@ import numpy as np
 import scipy.io as sio
 
 import os as _os
-PB = _os.environ.get("PB_DIR", "/home/admin/datasets/paderborn")
+PB = _os.environ.get("PB_DIR", str(__import__("pathlib").Path.home() / "datasets" / "paderborn"))
 CODE = re.compile(r"N(\d+)_M(\d+)_F(\d+)_([A-Za-z]+[\d]*)_(\d+)\Z")
 
 
